@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Updated Workout Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to right, #fdfcfb, #e2d1c3);
+      padding: 20px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2c3e50;
+      font-size: 2.2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 600px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .day-card {
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease;
+      color: #fff;
+    }
+    .day-card:hover { transform: scale(1.02); }
+    .day-title {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    ul { list-style: none; padding-left: 0; margin: 0; }
+    li { margin-bottom: 12px; }
+    a {
+      display: inline-block;
+      padding: 8px 12px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+      text-decoration: none;
+      color: #fff;
+      transition: background-color 0.2s;
+    }
+    a:hover { background-color: rgba(255, 255, 255, 0.35); }
+
+    /* Day themes */
+    .day1 { background: linear-gradient(135deg, #ff6b6b, #ff8787); }
+    .day2 { background: linear-gradient(135deg, #1abc9c, #48c9b0); }
+    .day3 { background: linear-gradient(135deg, #3498db, #5dade2); }
+    .day4 { background: linear-gradient(135deg, #f1c40f, #f39c12); color: #2c3e50; }
+    .day5 { background: linear-gradient(135deg, #9b59b6, #af7ac5); }
+    .day6 { background: linear-gradient(135deg, #2ecc71, #58d68d); }
+    .day7 { background: linear-gradient(135deg, #f8c6d8, #f6a5c0); color: #2c3e50; }
+
+    .day4 a, .day7 a { color: #2c3e50; }
+
+    /* Core activation block spans full width */
+    .core-block {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #2c3e50;
+    }
+    .core-block a { color: #2c3e50; }
+  </style>
+</head>
+<body>
+  <h1>🗓️ My Weekly Workout Plan</h1>
+
+  <div class="grid">
+
+    <!-- GLOBAL ADD: Core Activation (before every workout) -->
+    <div class="day-card core-block">
+      <div class="day-title">🔥 Daily Core Activation (Do Before Every Workout – 10 mins)</div>
+      <ul>
+        <li><a href="#" target="_blank">Dead Bugs – 2×10</a></li>
+        <li><a href="#" target="_blank">Bird Dogs – 2×10</a></li>
+        <li><a href="#" target="_blank">Glute Bridges – 2×15</a></li>
+        <li><a href="#" target="_blank">Side Plank – 30 sec each side</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 1 -->
+    <div class="day-card day1">
+      <div class="day-title">Day 1 – Upper (Strength Focus)</div>
+      <ul>
+        <li><a href="https://www.youtube.com/shorts/_FkbD0FhgVE" target="_blank">Bench Press – 4×5</a></li>
+        <li><a href="https://www.youtube.com/shorts/LyZH4UGdDTc" target="_blank">Seated Cable Row – 4×6</a></li>
+        <li><a href="https://www.youtube.com/watch?v=b5JzUH8gsOg" target="_blank">Seated Dumbbell Press – 3×6</a></li>
+        <li><a href="https://www.youtube.com/shorts/bNmvKpJSWKM" target="_blank">Pull-ups or Lat Pulldown – 3×8</a></li>
+        <li><a href="https://www.youtube.com/shorts/ez3YoWf62Eg" target="_blank">Bicep Barbell Curl – 3×10</a></li>
+        <li><a href="https://www.youtube.com/shorts/u36jNfqh8_U" target="_blank">Triceps Pushdown – 3×12</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-card day2">
+      <div class="day-title">Day 2 – Lower (Strength + Glutes/Quads) (Back/Knee Friendly)</div>
+      <ul>
+        <li><a href="https://www.youtube.com/shorts/OCkv4m0zPAk" target="_blank">Hip Thrusts – 4×10</a></li>
+        <li><a href="#" target="_blank">Goblet Squats (light) – 3×12</a></li>
+        <li><a href="https://www.youtube.com/shorts/e-FZ0ZinMpM" target="_blank">Hamstring Curls – 3×12</a></li>
+        <li><a href="#" target="_blank">Step-ups – 3×10 each leg</a></li>
+        <li><a href="https://www.youtube.com/shorts/PJGXyldAWk4" target="_blank">Calf Raises – 3×15</a></li>
+        <li><a href="#" target="_blank">Plank – 1×45 sec</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="day-card day3">
+      <div class="day-title">Day 3 – Push (Hypertrophy)</div>
+      <ul>
+        <li><a href="https://www.youtube.com/shorts/8fXfwG4ftaQ" target="_blank">Incline Dumbbell Press – 4×8–10</a></li>
+        <li><a href="https://www.youtube.com/shorts/Kl3LEzQ5Zqs" target="_blank">Dumbbell Lateral Raise – 4×12</a></li>
+        <li><a href="https://www.youtube.com/watch?v=b5JzUH8gsOg" target="_blank">Seated Overhead Dumbbell Press – 3×10</a></li>
+        <li><a href="https://www.youtube.com/shorts/y4RJDSOBEl8" target="_blank">Cable Chest Fly – 3×12</a></li>
+        <li><a href="https://www.youtube.com/shorts/K3mFeNz4e3w" target="_blank">Skull Crushers – 3×12</a></li>
+        <li><a href="#" target="_blank">Push-Ups – 2×max</a></li>
+        <li><a href="https://www.youtube.com/shorts/bcaNXuEKPCI" target="_blank">Face Pulls (optional) – 3×15</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="day-card day4">
+      <div class="day-title">Day 4 – Pull (Hypertrophy) (Back Friendly)</div>
+      <ul>
+        <li><a href="https://www.youtube.com/shorts/bNmvKpJSWKM" target="_blank">Lat Pulldown – 4×10</a></li>
+        <li><a href="https://www.youtube.com/shorts/LyZH4UGdDTc" target="_blank">Seated Cable Row – 3×12</a></li>
+        <li><a href="#" target="_blank">Chest-Supported Dumbbell Row – 3×10</a></li>
+        <li><a href="https://www.youtube.com/shorts/uxSjLsnm0VY" target="_blank">Biceps Curls (choose any curl) – 3×12</a></li>
+        <li><a href="#" target="_blank">Back Extension (bodyweight only) – 2×12 (slow)</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="day-card day5">
+      <div class="day-title">Day 5 – Legs (Hypertrophy) (Knee Friendly)</div>
+      <ul>
+        <li><a href="https://www.youtube.com/shorts/or1frhkjBDc" target="_blank">Bulgarian Split Squat (short range) – 3×10 each leg</a></li>
+        <li><a href="https://www.youtube.com/shorts/OCkv4m0zPAk" target="_blank">Hip Thrust – 3×12</a></li>
+        <li><a href="https://www.youtube.com/shorts/e-FZ0ZinMpM" target="_blank">Leg Curl – 3×12</a></li>
+        <li><a href="https://www.youtube.com/shorts/e-FZ0ZinMpM" target="_blank">Leg Extension (light) – 3×12</a></li>
+        <li><a href="#" target="_blank">Hip Abduction Machine – 3×15</a></li>
+        <li><a href="#" target="_blank">Incline Treadmill Walk – 5–10 min (easy)</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="day-card day6">
+      <div class="day-title">Day 6 – Core Stability + Conditioning (Waist Focus)</div>
+      <ul>
+        <li><a href="#" target="_blank">Core Stability Circuit – 3 Rounds</a></li>
+        <li><a href="#" target="_blank">• Dead Bugs – 10 reps</a></li>
+        <li><a href="#" target="_blank">• Side Plank – 30 sec each side</a></li>
+        <li><a href="#" target="_blank">• Bird Dog – 10 reps each side</a></li>
+        <li><a href="#" target="_blank">• McGill Curl-Up – 10 reps</a></li>
+        <li><a href="#" target="_blank">• Glute Bridge – 15 reps</a></li>
+        <li><a href="#" target="_blank">Then: 20 min brisk walking OR cycling</a></li>
+      </ul>
+    </div>
+
+    <!-- Day 7 -->
+    <div class="day-card day7">
+      <div class="day-title">Day 7 – Rest / Active Recovery</div>
+      <ul>
+        <li><a href="#">Light stretching</a></li>
+        <li><a href="#">Yoga</a></li>
+        <li><a href="#">Incline walk (easy pace)</a></li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
